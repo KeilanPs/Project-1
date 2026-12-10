@@ -256,10 +256,13 @@ h2 {
 
 .quiz-form {
   display: grid;
+  width: 100%;
+  min-width: 0;
   gap: 1rem;
 }
 
 .quiz-question {
+  width: 100%;
   min-width: 0;
   margin: 0;
   padding: 1.25rem;
@@ -274,6 +277,7 @@ h2 {
   padding: 0 0.4rem;
   color: var(--ink);
   font-weight: 700;
+  overflow-wrap: anywhere;
 }
 
 .question-number {
@@ -283,12 +287,16 @@ h2 {
 
 .quiz-options {
   display: grid;
+  width: 100%;
+  min-width: 0;
   gap: 0.55rem;
   margin-top: 0.5rem;
 }
 
 .quiz-options label {
   display: flex;
+  width: 100%;
+  min-width: 0;
   align-items: flex-start;
   gap: 0.65rem;
   padding: 0.65rem 0.75rem;
@@ -296,6 +304,11 @@ h2 {
   border-radius: 0.5rem;
   background: var(--canvas);
   cursor: pointer;
+}
+
+.quiz-options label span {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .quiz-options label:has(input:checked) {
@@ -710,7 +723,16 @@ pre code {
   }
 
   .quiz-question {
+    width: 100%;
     padding: 1rem;
+  }
+
+  .quiz-question legend {
+    padding-inline: 0.25rem;
+  }
+
+  .quiz-options label {
+    padding: 0.6rem;
   }
 
   th,

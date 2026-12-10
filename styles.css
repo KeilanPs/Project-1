@@ -273,26 +273,17 @@ h2 {
   box-shadow: 0 4px 16px rgb(22 47 70 / 4%);
 }
 
-.quiz-question legend {
-  float: left;
-  width: calc(100% - 0.5rem);
-  max-width: calc(100% - 0.5rem);
+.quiz-question-title {
+  width: 100%;
   margin: 0 0 0.75rem;
-  padding: 0 0.25rem;
+  padding: 0;
   color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.45;
+  letter-spacing: normal;
   overflow-wrap: anywhere;
-}
-
-.quiz-question legend + * {
-  clear: both;
-}
-
-.quiz-question > label,
-.quiz-question > input,
-.quiz-question > select {
-  clear: both;
 }
 
 .question-number {
@@ -740,10 +731,6 @@ pre code {
   .quiz-question {
     width: 100%;
     padding: 1rem;
-  }
-
-  .quiz-question legend {
-    padding-inline: 0.25rem;
   }
 
   .quiz-options label {

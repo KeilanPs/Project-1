@@ -7,7 +7,7 @@ const resultTime = document.querySelector("#result-time");
 const resultTimeout = document.querySelector("#result-timeout");
 const reviewList = document.querySelector("#quiz-review");
 const retakeButton = document.querySelector("#retake-quiz");
-const questionPrompts = [...quizForm.querySelectorAll(".quiz-question legend")]
+const questionPrompts = [...quizForm.querySelectorAll(".quiz-question-title")]
   .map((legend) => legend.textContent.trim());
 
 const timeLimitSeconds = 10 * 60;
